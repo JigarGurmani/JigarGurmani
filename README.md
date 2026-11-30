@@ -124,24 +124,6 @@ I build production-focused **SaaS platforms, AI-powered tools, multi-tenant syst
 
 </div>
 
-## 🐍 CONTRIBUTION ANIMATION
-
-<div align="center">
-
-<img alt="GitHub activity animated heading" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2400&pause=1300&color=FACC15&center=true&vCenter=true&width=720&lines=Every+commit+starts+with+an+idea...;Build.+Test.+Refine.+Ship.;Contribution+snake+generation+in+progress..." />
-
-<br/>
-
-<a href="https://github.com/ImranGurmani/ImranGurmani/actions/workflows/snake.yml"><img src="https://img.shields.io/github/actions/workflow/status/ImranGurmani/ImranGurmani/snake.yml?style=for-the-badge&label=Snake%20Generator&labelColor=08080C" alt="Live snake generator workflow status"/></a>
-
-<br/>
-
-[**View snake generator and workflow runs ↗**](https://github.com/ImranGurmani/ImranGurmani/actions/workflows/snake.yml)
-
-<sub>Snake SVG requires a successful GitHub Actions run to publish the output branch. The image is intentionally hidden until the generator is confirmed working.</sub>
-
-</div>
-
 ## 🤝 LET'S CREATE SOMETHING EXCEPTIONAL
 
 <div align="center">
